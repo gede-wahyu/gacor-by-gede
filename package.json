@@ -1,0 +1,29 @@
+{
+  "name": "gacor-by-gede",
+  "version": "1.0.0",
+  "description": "Cashflow AI Bot — Telegram bot for automatic financial tracking powered by Gemini AI and Google Sheets",
+  "private": true,
+  "scripts": {
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "deploy": "clasp deploy",
+    "open": "clasp open",
+    "login": "clasp login",
+    "logs": "clasp logs --watch",
+    "status": "clasp status"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "google-apps-script",
+    "telegram-bot",
+    "gemini-ai",
+    "cashflow",
+    "finance"
+  ],
+  "author": "gacor-by-gede"
+}

@@ -1,0 +1,8 @@
+# Normalize line endings untuk semua file teks
+* text=auto
+
+# Force LF untuk file kode
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
