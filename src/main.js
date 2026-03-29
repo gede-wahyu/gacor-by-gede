@@ -15,8 +15,8 @@ function doPost(e) {
     const update = JSON.parse(e.postData.contents);
     Logger.log('[doPost] Received update: ' + JSON.stringify(update));
 
-    // TODO Phase 2: Implement routeUpdate(update) in handler.js and call it here.
-
+    // Phase 2: Call routeUpdate to handle the message
+    routeUpdate(update);
   } catch (error) {
     Logger.log('[doPost] Error: ' + error.message);
   }

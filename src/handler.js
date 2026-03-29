@@ -24,7 +24,18 @@ function routeUpdate(update) {
 
   Logger.log(`[Handler] Incoming from ${username} (${userId}): "${text}"`);
 
-  // TODO Phase 2: Handle commands (/start, /help)
+  // Phase 2: Handle commands (/start, /help)
+  if (text.startsWith('/start')) {
+    const welcomeMsg = `Hello ${username}! 👋\nWelcome to Cashflow AI Bot.\n\nSend me a natural language message like "lunch 21k" to record an expense.`;
+    sendMessage(chatId, welcomeMsg);
+    return;
+  }
+
+  // Phase 2: Echo bot functionality for general text
+  // Later (Phase 3 & 4) this will be replaced with Gemini integration
+  const echoMsg = `[Echo] I received your message:\n_"${text}"_\n\n_AI parsing will be implemented in Phase 3._`;
+  sendMarkdown(chatId, echoMsg);
+
   // TODO Phase 3: Call processMessage(text) from gemini.js
   // TODO Phase 4: Based on intent, invoke saveTransaction() or report query routines
 }
